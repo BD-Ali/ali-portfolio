@@ -264,6 +264,7 @@
       font-size: 1rem;
       color: var(--green);
       margin-top: 10px;
+      min-height: 1.6em; /* keep height while the text is empty, so the layout doesn't jump */
     }
     .typed-wrapper .typed-cursor { color: var(--primary); }
     .cta-row {
@@ -1098,7 +1099,8 @@
       backSpeed: 25,
       backDelay: 2000,
       loop: true,
-      smartBackspace: true
+      smartBackspace: true,
+      contentType: null // plain text: in HTML mode '&' is parsed as an entity and breaks typing
     });
 
     // Active nav
